@@ -42,6 +42,17 @@ flowchart TD
 
 ---
 
+## 🛠️ Technologies Used
+
+- **LangGraph** – for building node-based agent workflows  
+- **LangChain Core** – message and LLM interaction  
+- **Groq LLaMA 3.3 70B** – extremely fast inference  
+- **Python 3.10+**
+
+---
+
+---
+
 ## 📌 Router Logic
 
 The routing LLM follows this system prompt:
@@ -120,14 +131,5 @@ Output:
 [5, 4, 3, 2, 1]
 ```
 
----
 
-## 🛠️ Technologies Used
-
-- **LangGraph** – for building node-based agent workflows  
-- **LangChain Core** – message and LLM interaction  
-- **Groq LLaMA 3.3 70B** – extremely fast inference  
-- **Python 3.10+**
-
----
 
